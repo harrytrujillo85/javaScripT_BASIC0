@@ -1,0 +1,20 @@
+/* Estilos para el textarea pricipal */
+#catchkey {
+  width: 300px;
+  height: 150px;
+  border: 1px solid black;
+  padding: 10px;
+  font-size: 16px;
+}
+
+/* Estilos para el textarea de solo lectura */
+
+#readkey {
+  width: 300px;
+  height: 150px;
+  border: 1px solid gray ;
+  padding: 10px;
+  font-size: 16px;
+  background-color: aliceblue; /* color de fondo claro*/
+  color: #555; /* Texto gris*/
+}
